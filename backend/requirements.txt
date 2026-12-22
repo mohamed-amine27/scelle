@@ -16,4 +16,4 @@ certifi
 rfc3161-client>=1.0
 pyhanko>=0.31
 segno>=1.6
-boto3>=1.35
+boto3>=1.45.5
