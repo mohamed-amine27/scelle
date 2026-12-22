@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.coverage
+.venv/
+.env
+node_modules/
+dist/
+test-results/
+playwright-report/
+sauvegardes/
+*.sauvegarde

@@ -1,0 +1,17 @@
+# Mise en ligne sur Render, sans terminal : New > Blueprint, puis choisissez ce dépôt.
+# Une seule valeur à coller : DATABASE_URL. Tout le reste se règle ensuite dans l'application.
+services:
+  - type: web
+    name: scelle
+    runtime: docker
+    plan: free             # en production : starter (ne s'endort jamais). Modifiable ensuite dans Render.
+    region: frankfurt
+    healthCheckPath: /api/sante
+    envVars:
+      - { key: DATABASE_URL, sync: false }           # adresse postgresql:// donnée par Neon
+      # Générées une seule fois par Render. Copiez CLE_CHIFFREMENT et CLE_SIGNATURE en lieu sûr :
+      # sans elles, les preuves et les sauvegardes sont illisibles.
+      - { key: SECRET_KEY, generateValue: true }
+      - { key: CLE_CHIFFREMENT, generateValue: true }
+      - { key: CLE_SIGNATURE, generateValue: true }
+      - { key: CODE_INSTALLATION, generateValue: true }  # demandé à la première ouverture du site

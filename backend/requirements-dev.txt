@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest>=8.0
+pytest-cov>=5.0
+httpx2
+pypdf>=5.0
+moto[server]>=5.0

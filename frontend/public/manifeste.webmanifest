@@ -1,0 +1,5 @@
+{
+  "name": "Scellé", "short_name": "Scellé", "lang": "fr", "start_url": "/capture", "display": "standalone",
+  "background_color": "#eef1f0", "theme_color": "#10231d",
+  "icons": [{ "src": "/icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
