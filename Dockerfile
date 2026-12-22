@@ -1,4 +1,4 @@
-FROM node:22-alpine AS interface
+FROM node:26-alpine AS interface
 WORKDIR /app
 COPY frontend/package*.json ./
 RUN npm ci
